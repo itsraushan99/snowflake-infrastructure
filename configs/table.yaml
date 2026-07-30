@@ -1,0 +1,89 @@
+tables:
+
+  # ==========================
+  # SALES_DB -> RAW
+  # ==========================
+
+  - database: SALES_DB
+    schema: RAW
+    name: CUSTOMER
+
+  - database: SALES_DB
+    schema: RAW
+    name: PRODUCT
+
+  - database: SALES_DB
+    schema: RAW
+    name: ORDERS
+
+  - database: SALES_DB
+    schema: RAW
+    name: ORDER_ITEMS
+
+  - database: SALES_DB
+    schema: RAW
+    name: PAYMENT
+
+  # ==========================
+  # SALES_DB -> STAGE
+  # ==========================
+
+  - database: SALES_DB
+    schema: STAGE
+    name: CUSTOMER_STAGE
+
+  - database: SALES_DB
+    schema: STAGE
+    name: PRODUCT_STAGE
+
+  - database: SALES_DB
+    schema: STAGE
+    name: SALES_STAGE
+
+  - database: SALES_DB
+    schema: STAGE
+    name: PAYMENT_STAGE
+
+  # ==========================
+  # SALES_DB -> MART
+  # ==========================
+
+  - database: SALES_DB
+    schema: MART
+    name: DIM_CUSTOMER
+
+  - database: SALES_DB
+    schema: MART
+    name: DIM_PRODUCT
+
+  - database: SALES_DB
+    schema: MART
+    name: DIM_DATE
+
+  - database: SALES_DB
+    schema: MART
+    name: FACT_SALES
+
+  # ==========================
+  # HR_DB -> RAW
+  # ==========================
+
+  - database: HR_DB
+    schema: RAW
+    name: EMPLOYEE
+
+  - database: HR_DB
+    schema: RAW
+    name: DEPARTMENT
+
+  - database: HR_DB
+    schema: RAW
+    name: DESIGNATION
+
+  - database: HR_DB
+    schema: RAW
+    name: SALARY
+
+  - database: HR_DB
+    schema: RAW
+    name: ATTENDANCE

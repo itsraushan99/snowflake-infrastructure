@@ -1,0 +1,16 @@
+schemas:
+  - database: SALES_DB
+    name: RAW
+    comment: "Raw Layer"
+
+  - database: SALES_DB
+    name: STAGE
+    comment: "Stage Layer"
+
+  - database: SALES_DB
+    name: MART
+    comment: "Business Layer"
+
+  - database: HR_DB
+    name: RAW
+    comment: "Raw Layer"

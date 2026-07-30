@@ -1,0 +1,11 @@
+organization_name = "YOUR_ORG"
+
+account_name = "YOUR_ACCOUNT"
+
+user = "YOUR_USERNAME"
+
+password = "YOUR_PASSWORD"
+
+role = "ACCOUNTADMIN"
+
+warehouse = "COMPUTE_WH"

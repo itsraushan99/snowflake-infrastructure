@@ -1,0 +1,6 @@
+databases:
+  - name: SALES_DB
+    comment: "Sales Database"
+
+  - name: HR_DB
+    comment: "HR Database"
